@@ -1,0 +1,51 @@
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22> cd lec-3-node-homework             
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> node app.js display_all_iteams     
+not found data users in users file
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> node app.js display_iteam --id=1   
+not found data users in users file
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> node app.js delete --id=1                            
+not found data users in users file
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> node app.js add --fname='yasmeen' --lname='sharaf eddin' --age=24 --city='Damascus' --id=1
+success add new user to users file
+______________________________________
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> node app.js add --fname='omar' --lname='sharaf eddin' --age=24 --city='Damascus' --id=2
+success add new user to users file
+______________________________________
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> node app.js add --fname='omar' --lname='sharaf eddin'
+ --age=24 --city='Damascus' --id=2
+data user already found in users file
+______________________________________
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> node app.js display_all_iteams                       
+______________________________________
+Display All data users of users file :
+
+        id: 1
+        fname: yasmeen
+        lname: sharaf eddin
+        age: 24
+        city: Damascus
+______________________________________
+
+        id: 2
+        fname: omar
+        lname: sharaf eddin
+        age: 24
+        city: Damascus
+______________________________________
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> node app.js display_iteam --id=100                   
+id user not found in users file
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> node app.js display_iteam --id=1  
+Display user by id of users file :
+
+            id: 1
+            fname: yasmeen
+            lname: sharaf eddin
+            age: 24
+            city: Damascus
+______________________________________
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> node app.js delete --id=100                          
+id user not found in users file
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> node app.js delete --id=1  
+success delete user by id of users file
+______________________________________
+PS C:\Users\Yasmeen\.vscode\backend nodeJs SEF Academy 2025-10-22\lec-3-node-homework> 
